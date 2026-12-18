@@ -15,6 +15,7 @@ Each document records when it was researched and links a source for every claim.
 | [data-sources.md](data-sources.md) | Which access, route and waterway data is machine-readable, and under what licence |
 | [kayak-spw-access-points.md](kayak-spw-access-points.md) | What the SPW kayak site publishes (92 aires, live stretch status, public ArcGIS service, terms), compared with the app's access status; overtakes parts of data-sources.md and hydrometry.md (researched 2026-11-01) |
 | [official-access-points-flanders-brussels.md](official-access-points-flanders-brussels.md) | Whether Flanders and Brussels have official put-in and take-out points the app could use: De Vlaamse Waterweg, VMM, Sport Vlaanderen, the Port of Brussels charts, licences, where a point is a rule, and an OpenStreetMap comparison (researched 2026-11-02) |
+| [garmin-companion.md](garmin-companion.md) | A Connect IQ data field that follows a packraft-go trip on a Forerunner 255: what the watch exposes, how the trip gets there, and a first version (researched 2026-12-18, #267) |
 | [map-layers.md](map-layers.md) | Other map base layers (Belgian aerial imagery, NGI topo, hillshade, overlays, keyed providers): terms, Web Mercator support and Leaflet integration (researched 2026-10-28) |
 
 Researched 2026-10-12, from sources the user supplied (Sport Vlaanderen, Peddelsport Vlaanderen, kayak.spw.wallonie.be) and the official sources they lead to.
